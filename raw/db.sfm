@@ -2528,7 +2528,7 @@
 \d_en acacia species
 \is_en 1.5
 \sd_en Plant
-\z1 Acadia simsii
+\z1 Acacia simsii
 \z2 Called this because it's in the savannah. Leaves are a bit larger than gll, birds like to lick the juices
 \dt 28.Aug.2019
 
@@ -9136,6 +9136,7 @@
 \np_en First given as bknd; JN then gave as bknbkn but other speakers corrected back to bkn
 \pc Pictures\Abrus precatorius IMG_0216 (1).JPG
 \pc Pictures\Abrus precatorius IMG_0216 (2).JPG
+\pc Pictures\Abrus precatorius IMG_0216 (4).JPG
 \is_en 1.5
 \sd_en Plant
 \z1 Abrus precatorius
@@ -42435,6 +42436,7 @@
 \pc Pictures\Jacana.jpg
 \is_en 1.6.1.2
 \sd_en Bird
+\z0 AudioVisual\CombCrestedJacana.mp3
 \z1 Irediparra gallinacean
 \sn 2
 \ps_en common noun
@@ -42555,7 +42557,7 @@
 \np_en check that saragal and saragao are different, also that saragao and saragawa are different
 \is_en 1.5
 \sd_en Plant
-\z1 Amomum aceuleatum. 
+\z1 Amomum aculeatum
 \z2 Bandicoots eat its fruit. 
 \dt 28.Aug.2019
 
@@ -46656,6 +46658,7 @@
 \pc Pictures\146367952.9bdHQ1QW.Variable_Goshawk (Grey_Goshawk)_0918.jpg
 \is_en 1.6.1.2
 \sd_en Bird
+\z0 AudioVisual\GreyGoshawk.mp3
 \z1 Accipiter fasciatus; Aviceda subcristata; Accipiter cirrocephalus; Accipiter poliocephalus
 \sn 2
 \ps_en common noun
