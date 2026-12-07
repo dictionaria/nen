@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cldfbench_nen"
+license-files = ["LICENSE"]
+dependencies = [
+    "cldfbench[glottolog]",
+    "pydictionaria",
+    "simplepybtex",
+]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+test = ["pytest-cldf"]
+
+[project.entry-points."cldfbench.dataset"]
+nen = "cldfbench_nen:Dataset"
+
+[tool.setuptools]
+py-modules = ["cldfbench_nen"]
+include-package-data = true
+
+[tool.pytest.ini_options]
+testpaths = ["test.py"]
+addopts = "--cldf-metadata=cldf/cldf-metadata.json"

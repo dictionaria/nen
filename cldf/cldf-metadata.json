@@ -8,6 +8,9 @@
     "dc:bibliographicCitation": "Evans, Nicholas. 2019. Nen dictionary. Dictionaria 8. 1-5005 (Available online at https://dictionaria.clld.org/contributions/nen)",
     "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Dictionary",
     "dc:creator": "Nicholas Evans",
+    "dc:hasPart": [
+        "https://doi.org/10.5281/zenodo.21642833"
+    ],
     "dc:identifier": "https://dictionaria.clld.org/contributions/nen",
     "dc:license": "https://creativecommons.org/licenses/by/4.0/",
     "dc:title": "Nen Dictionary",
@@ -16,13 +19,13 @@
         {
             "rdf:about": "https://github.com/dictionaria/nen",
             "rdf:type": "prov:Entity",
-            "dc:created": "v1.3",
+            "dc:created": "v1.4",
             "dc:title": "Repository"
         },
         {
             "rdf:about": "https://github.com/glottolog/glottolog",
             "rdf:type": "prov:Entity",
-            "dc:created": "v5.3",
+            "dc:created": "v5.4-7-g0ba8d387753",
             "dc:title": "Glottolog"
         }
     ],
@@ -493,7 +496,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#MediaTable",
-            "dc:extent": 572,
+            "dc:extent": 1281,
             "tableSchema": {
                 "columns": [
                     {
@@ -544,11 +547,26 @@
                         "name": "Language_ID"
                     },
                     {
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#mediaReference",
+                        "name": "Main_Entry"
+                    },
+                    {
                         "datatype": "integer",
                         "name": "size"
                     }
                 ],
                 "foreignKeys": [
+                    {
+                        "columnReference": [
+                            "Main_Entry"
+                        ],
+                        "reference": {
+                            "resource": "media.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
                     {
                         "columnReference": [
                             "Language_ID"
