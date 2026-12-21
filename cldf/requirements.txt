@@ -1,49 +1,59 @@
 attrs==26.1.0
-babel==2.19.0
-bibtexparser==2.1.0
+babel==2.18.0
+bibtexparser==2.0.0b9
 bs4==0.0.2
-certifi==2026.11.20
+certifi==2026.6.17
 cldfbench==2.0.1
--e git+https://github.com/dictionaria/nen@795deb3650058ccb42a6f8ddcd4450a7859ebe6e#egg=cldfbench_nen
+-e git+https://github.com/dictionaria/daakaka@45a56934d2cf5be639293d9c4dd844922ae4ceaf#egg=cldfbench_daakaka
+-e git+https://github.com/dictionaria/hdi@1479289e189d6f31238277f296291441f75b70ff#egg=cldfbench_hdi
+-e git+https://github.com/dictionaria/kalamang@c3833812f4f048db5017cd85c2bda7ec885ef9bb#egg=cldfbench_kalamang
+-e git+https://github.com/dictionaria/teanu@67f7ac6afbf389e74f05225661861ccae8ff731d#egg=cldfbench_teanu
+-e git+https://github.com/dictionaria/wanukaka@ea81aae44b80f728845d1639e9e1ebb482e53ae4#egg=cldfbench_wanukaka
 cldfcatalog==1.7.0
 cldfzenodo==3.3.0
-clldutils==5.0.0
-colorlog==6.12.0
-csvw==4.2.0
+clldutils==4.0.0
+colorama==0.4.6
+colorlog==6.10.1
+csvw==4.1.0
 gitdb==4.0.12
-idna==3.21
-iniconfig==2.3.1
+html5lib==1.1
+idna==3.18
+iniconfig==2.3.0
 isodate==0.7.2
 jsonschema==4.26.0
-lxml==6.2.1
-Markdown==3.11.4
+lxml==6.1.1
+Markdown==3.10.2
 nameparser==3.2.1
 newick==1.11.0
-platformdirs==4.14.9
-pluggy==1.7.0
-prettytable==3.19.0
+openpyxl==3.1.5
+platformdirs==4.10.0
+pluggy==1.6.0
+prettytable==3.18.0
+pycdstar==1.2.2
 pycldf==2.2.0
-pyconcepticon==4.1.0
+pyconcepticon==4.0.0
 pycountry==26.2.16
-pydictionaria==4.0.0
+-e git+https://github.com/dictionaria/pydictionaria@115cc319c0c7e7dcd50582d0c96cf68da57fcb40#egg=pydictionaria
 pyglottolog==5.0.0
-Pygments==2.21.0
-pylatexenc==2.11
-pytest==9.2.0
-python-dateutil==4.0.0
+Pygments==2.20.0
+pylatexenc==2.10
+pytest==9.1.1
+python-dateutil==2.9.0.post0
 rdflib==7.6.0
 referencing==0.37.0
 requests==2.34.2
 rfc3986==1.5.0
-simplepybtex==0.1.1
+simplepybtex==0.1.0
 six==1.17.0
 smmap==5.0.3
-soupsieve==4.1.4
-SQLAlchemy==2.1.10
-termcolor==3.4.0
-tqdm==4.70.1
+soupsieve==2.8.4
+SQLAlchemy==2.1.9
+termcolor==3.3.0
+tqdm==4.68.3
 transliterate==1.10.2
 typing_extensions==4.16.0
 Unidecode==1.4.0
 uritemplate==4.2.0
-urllib3==2.8.0
+urllib3==2.7.0
+webencodings==0.5.1
+xlrd==2.0.2
